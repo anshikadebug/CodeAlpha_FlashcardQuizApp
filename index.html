@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeAlpha Flashcard Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="panel intro">
+      <p class="eyebrow">Study deck</p>
+      <h1>Flashcard Quiz App</h1>
+      <p>Create, review, edit, and delete flashcards. Your deck is saved in the browser automatically.</p>
+    </section>
+
+    <section class="panel flashcard-area">
+      <div class="deck-status">
+        <span id="cardCounter">Card 1 of 1</span>
+        <button id="deleteBtn" class="ghost">Delete</button>
+      </div>
+
+      <article id="flashcard" class="flashcard">
+        <p id="cardLabel">Question</p>
+        <h2 id="cardText"></h2>
+      </article>
+
+      <div class="controls">
+        <button id="prevBtn">Previous</button>
+        <button id="showBtn" class="primary">Show Answer</button>
+        <button id="nextBtn">Next</button>
+      </div>
+    </section>
+
+    <section class="panel editor">
+      <h2>Add or Edit Card</h2>
+      <form id="cardForm">
+        <label>
+          Question
+          <textarea id="questionInput" required></textarea>
+        </label>
+        <label>
+          Answer
+          <textarea id="answerInput" required></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="primary">Save Card</button>
+          <button type="button" id="newBtn" class="ghost">New Card</button>
+        </div>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
