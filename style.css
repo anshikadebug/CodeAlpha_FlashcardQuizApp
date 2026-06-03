@@ -1,12 +1,13 @@
 :root {
-  --bg: #f5f7fb;
-  --text: #1f2937;
-  --muted: #64748b;
-  --line: #d8e0ec;
-  --primary: #2563eb;
-  --primary-dark: #1d4ed8;
-  --surface: #ffffff;
-  --accent: #10b981;
+  --bg: #d9f3ff;
+  --text: #172033;
+  --muted: #52677f;
+  --line: #a9d6ef;
+  --primary: #2364d2;
+  --primary-dark: #1747a6;
+  --surface: #fffdf7;
+  --accent: #14b890;
+  --warm: #ffb84d;
 }
 
 * {
@@ -17,7 +18,10 @@ body {
   margin: 0;
   min-height: 100vh;
   font-family: Arial, Helvetica, sans-serif;
-  background: var(--bg);
+  background:
+    radial-gradient(circle at 12% 12%, rgba(255, 184, 77, 0.42), transparent 28%),
+    radial-gradient(circle at 88% 18%, rgba(20, 184, 144, 0.28), transparent 26%),
+    linear-gradient(135deg, #d9f3ff 0%, #f0fff7 52%, #fff3d8 100%);
   color: var(--text);
 }
 
@@ -35,16 +39,19 @@ body {
   border: 1px solid var(--line);
   border-radius: 8px;
   padding: 24px;
-  box-shadow: 0 10px 30px rgba(31, 41, 55, 0.08);
+  box-shadow: 0 14px 34px rgba(35, 100, 210, 0.14);
 }
 
 .intro {
   grid-column: 1 / -1;
+  background: linear-gradient(135deg, #2364d2, #14b890);
+  color: white;
+  border-color: transparent;
 }
 
 .eyebrow {
   margin: 0 0 8px;
-  color: var(--accent);
+  color: var(--warm);
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0;
@@ -64,6 +71,10 @@ h1, h2, p {
   color: var(--muted);
 }
 
+.intro p:last-child {
+  color: #e9fbff;
+}
+
 .deck-status,
 .controls,
 .form-actions {
@@ -79,8 +90,8 @@ h1, h2, p {
   margin: 22px 0;
   padding: 28px;
   border-radius: 8px;
-  border: 2px solid #bfdbfe;
-  background: linear-gradient(135deg, #eff6ff, #ffffff);
+  border: 2px solid #7dd3fc;
+  background: linear-gradient(135deg, #e0f7ff 0%, #fff7dd 60%, #e7fff5 100%);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -103,7 +114,7 @@ button {
   font-weight: 700;
   cursor: pointer;
   color: var(--text);
-  background: #e2e8f0;
+  background: #d5ecff;
 }
 
 button:hover {
@@ -120,7 +131,7 @@ button:hover {
 }
 
 .ghost {
-  background: transparent;
+  background: #fff8e6;
   border: 1px solid var(--line);
 }
 
